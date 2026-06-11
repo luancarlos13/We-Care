@@ -50,6 +50,6 @@ Este projeto demonstra a aplicação prática de HTML e CSS na criação de uma 
 
 ## 🖇️ Links 
 
-Repositório: 
+Repositório: https://github.com/luancarlos13/We-Care
 
-Deploy do Projeto: 
+Deploy do Projeto: https://luancarlos13.github.io/We-Care/
